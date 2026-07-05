@@ -1,0 +1,13 @@
+# Python
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Java / Maven
+sports-data-api/target/
+sports-data-api/.idea/
+sports-data-api/*.iml
+
+# Général
+.env
