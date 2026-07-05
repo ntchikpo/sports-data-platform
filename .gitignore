@@ -8,6 +8,6 @@ __pycache__/
 sports-data-api/target/
 sports-data-api/.idea/
 sports-data-api/*.iml
-
+sports-data-api/src/main/resources/application.properties
 # Général
 .env
